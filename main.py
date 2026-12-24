@@ -3,7 +3,7 @@
 from pathlib import Path
 
 REFILL_TEXT = (
-    "Ben, it's 3:00 PM. Empty since 10:15 while you baby that $60 Stanley. "
+    "Ben, 3:00 PM. Still empty since 10:15 while you cuddle that $60 Stanley. "
     "Refill me, or I stop hiding Diane's lipstick from HR."
 )
 
